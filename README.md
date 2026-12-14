@@ -5,8 +5,8 @@
 [Portfolio](https://sbeviewonder.github.io/) · [Engineer’s profile](https://sbeviewonder.github.io/engineer.html) · [Email](mailto:chebli.ab7@gmail.com)
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sbeviewonder/Sbeviewonder/main/assets/roaming-ai-companions-still.png">
-  <img src="assets/roaming-ai-companions.gif" alt="OpenAI’s original Codex companion, the Claude Code crab Clawd, and Google’s Antigravity icon roam across the page." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sbeviewonder/Sbeviewonder/main/assets/chatty-ai-companions-still.png">
+  <img src="assets/chatty-ai-companions.gif" alt="Clawd, the OpenAI Codex pet, and the Antigravity companion wander, chat, and apologize after bumping into each other." width="100%">
 </picture>
 
 As generative AI took off, I left the Mechanical Engineering program at McGill University and taught myself AI engineering. Today I build privacy-conscious AI workflows, auditable decision systems, and tools that help teams verify outcomes.
