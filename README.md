@@ -5,8 +5,8 @@
 [Portfolio](https://sbeviewonder.github.io/) · [Engineer’s profile](https://sbeviewonder.github.io/engineer.html) · [Email](mailto:chebli.ab7@gmail.com)
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sbeviewonder/Sbeviewonder/main/assets/ai-companion-woodland-cast-still.png">
-  <img src="assets/ai-companion-woodland-cast.webp" alt="Nine tiny AI companions explore a woodland. Dewey hops along the right ledge, Seedy burrows into the ground, Kiro floats, and Molty waves." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sbeviewonder/Sbeviewonder/main/assets/ai-companion-woodland-glide-still.png">
+  <img src="assets/ai-companion-woodland-glide.webp" alt="Nine tiny AI companions explore a woodland. Dewey hops along the right ledge, Seedy burrows into the ground, Kiro floats, and Molty waves." width="100%">
 </picture>
 
 As generative AI took off, I left the Mechanical Engineering program at McGill University and taught myself AI engineering. Today I build privacy-conscious AI workflows, auditable decision systems, and tools that help teams verify outcomes.
