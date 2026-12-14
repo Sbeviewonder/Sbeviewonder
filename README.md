@@ -4,7 +4,7 @@
 
 [Portfolio](https://sbeviewonder.github.io/) · [Engineer’s profile](https://sbeviewonder.github.io/engineer.html) · [Email](mailto:chebli.ab7@gmail.com)
 
-<img src="assets/signal-module.png" alt="A glass computing module with a mint signal passing through its layers" width="600">
+<img src="assets/ai-companions.gif" alt="Animated terminal booting three original pixel-art companions: a mint robot for OpenAI, a coral fox for Claude, and a violet astronaut cat for Antigravity." width="900">
 
 As generative AI took off, I left the Mechanical Engineering program at McGill University and taught myself AI engineering. Today I build privacy-conscious AI workflows, auditable decision systems, and tools that help teams verify outcomes.
 
