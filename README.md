@@ -6,7 +6,7 @@
 
 <img src="assets/signal-module.png" alt="A glass computing module with a mint signal passing through its layers" width="600">
 
-As generative AI took off, I left McGill University and taught myself AI engineering. Today I build privacy-conscious AI workflows, auditable decision systems, and tools that help teams verify outcomes.
+As generative AI took off, I left the Mechanical Engineering program at McGill University and taught myself AI engineering. Today I build privacy-conscious AI workflows, auditable decision systems, and tools that help teams verify outcomes.
 
 ## Selected work
 
