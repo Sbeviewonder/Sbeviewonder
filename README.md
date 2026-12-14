@@ -15,10 +15,11 @@ As generative AI took off, I left the Mechanical Engineering program at McGill U
 
 | Project | What you can inspect |
 | --- | --- |
-| **Data Masking Engine for AI Workflows** | Follow a customer request through reversible masking, the provider payload, and the restored draft. [Case study](https://sbeviewonder.github.io/case-studies/privacy-and-cost.html) · [Playground](https://sbeviewonder.github.io/demos.html#masking) |
-| **Atlas** | Inspect a recorded paper-trade decision and the complete results of two tuning runs. [Case study](https://sbeviewonder.github.io/case-studies/atlas.html) · [Paper results](https://sbeviewonder.github.io/demos.html#atlas) |
-| **AI Audit Framework and Executive Assessment** | A fictional brokerage assessment with a risk register and measurable pilot controls. [Assessment](https://sbeviewonder.github.io/case-studies/ai-audit.html) |
-| **PDF Question Answering** | Find a source passage, verify its page citation, and see how the demo handles unsupported questions. [Demo](https://sbeviewonder.github.io/demos.html#pdf) |
+| **Data Masking Engine for AI Workflows** | Follow a customer request through reversible masking, the provider payload, and the restored draft. [Case study](https://sbeviewonder.github.io/case-studies/privacy-and-cost.html) · [Playground](https://sbeviewonder.github.io/demos.html#masking) · [Code](https://github.com/Sbeviewonder/data-masking-engine) |
+| **Atlas** | Inspect a recorded paper-trade decision and the complete results of two tuning runs. [Case study](https://sbeviewonder.github.io/case-studies/atlas.html) · [Paper results](https://sbeviewonder.github.io/demos.html#atlas) · [Code](https://github.com/Sbeviewonder/atlas-paper-replay) |
+| **AI Audit Framework and Executive Assessment** | A fictional brokerage assessment with a risk register and measurable pilot controls. [Assessment](https://sbeviewonder.github.io/case-studies/ai-audit.html) · [Code](https://github.com/Sbeviewonder/ai-audit-framework) |
+| **PDF Question Answering** | Find a source passage, verify its page citation, and see how the demo handles unsupported questions. [Demo](https://sbeviewonder.github.io/demos.html#pdf) · [Code](https://github.com/Sbeviewonder/document-retrieval-lab) |
+| **Machine Learning Evaluation Lab** | Reproduce the Fashion-MNIST baseline and inspect four evaluation case studies. [Case studies](https://sbeviewonder.github.io/projects.html#evaluation) · [Code](https://github.com/Sbeviewonder/ml-evaluation-lab) |
 
 [Browse all projects](https://sbeviewonder.github.io/projects.html)
 
