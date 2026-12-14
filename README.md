@@ -41,5 +41,6 @@ As generative AI took off, I left the Mechanical Engineering program at McGill U
 
 - [CodeCraftHub](https://github.com/Sbeviewonder/codecrafthub) — Flask course tracker with a browser interface and JSON persistence.
 - [Text Emotion Detection](https://github.com/Sbeviewonder/oaqjp-final-project-emb-ai) — IBM Skills Network coursework with a Flask interface.
+- [Darija OCR Evaluation](https://github.com/Sbeviewonder/darija-ocr-evaluation) — Synthetic fixtures that trace OCR errors into classification.
 
 [Companion artwork credits](assets/roaming-companion-credits.md)
