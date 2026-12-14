@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Sbeviewonder/Sbeviewonder/main/assets/ai-companion-woodland-glide-still.png">
-  <img src="assets/ai-companion-woodland-glide.webp" alt="Nine tiny AI companions explore a woodland. Dewey hops along the right ledge, Seedy burrows into the ground, Kiro floats, and Molty waves." width="100%">
+  <img src="https://raw.githubusercontent.com/Sbeviewonder/Sbeviewonder/1547cbb02d39c0505a33118f1162b65295e92fc9/assets/ai-companion-woodland-glide.webp" alt="Nine tiny AI companions explore a woodland. Dewey hops along the right ledge, Seedy burrows into the ground, Kiro floats, and Molty waves." width="100%">
 </picture>
 
 As generative AI took off, I left the Mechanical Engineering program at McGill University and taught myself AI engineering. Today I build privacy-conscious AI workflows, auditable decision systems, and tools that help teams verify outcomes.
